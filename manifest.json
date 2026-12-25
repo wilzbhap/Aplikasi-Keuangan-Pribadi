@@ -1,0 +1,10 @@
+{
+  "name": "Dompetku — Keuangan Pribadi William Pratama",
+  "short_name": "Dompetku",
+  "description": "Aplikasi web modern & mobile-friendly untuk mengelola keuangan pribadi William Pratama.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#6464D9",
+  "theme_color": "#6464D9",
+  "lang": "id"
+}
